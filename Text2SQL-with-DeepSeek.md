@@ -62,6 +62,7 @@ If you're specifically looking for free options, DeepSeek models currently offer
 
 ***
 Hands-on test:  
+[pip安装各种依赖包](http://class.wucai.com/#/7-python)  
 ```Python
 from langchain_community.agent_toolkits.sql.base import create_sql_agent
 from langchain_community.agent_toolkits.sql.toolkit import SQLDatabaseToolkit
