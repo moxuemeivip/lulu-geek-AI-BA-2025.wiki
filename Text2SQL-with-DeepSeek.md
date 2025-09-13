@@ -1,4 +1,4 @@
-# what model can support SQLDatabaseToolkit? Does qwen-turbo support it? or any deekseek model can be suggested?
+# what model can support SQLDatabaseToolkit? Does qwen-turbo support it? or any deekseek model can be suggested?  
 
 ## Models Supporting SQLDatabaseToolkit
 
@@ -107,10 +107,10 @@ Magic result:
 > Entering new SQL Agent Executor chain...
 I'll help you find the top 5 heroes with the highest attack power. Let me start by exploring the database structure.
 
-Action: sql_db_list_tables
+Action: sql_db_list_tables  
 Action Input: address, asset_grades, bank, car_sales, customers, dept, employee, form, height_grades, hero_score, heros, orders, person, player, player_score, student, team, team_score, test_work, trips, user, users, using, weatherI see several tables that might be related to heroes. The most relevant ones appear to be "heros" and "hero_score". Let me check the schema of these tables to find the attack power column.
 
-Action: sql_db_schema
+Action: sql_db_schema  
 Action Input: heros, hero_score
 CREATE TABLE hero_score (
         id INTEGER NOT NULL AUTO_INCREMENT, 
@@ -127,7 +127,7 @@ id      score   name
 3       92      刘备
 */
 
-
+```SQL
 CREATE TABLE heros (
         id INTEGER NOT NULL AUTO_INCREMENT, 
         name VARCHAR(255) CHARACTER SET utf8 COLLATE utf8_general_ci NOT NULL, 
@@ -156,26 +156,28 @@ CREATE TABLE heros (
         birthdate DATE, 
         PRIMARY KEY (id)
 )ENGINE=InnoDB DEFAULT CHARSET=utf8mb3
-
-/*
+```
+/*  
 3 rows from heros table:
 id      name    hp_max  hp_growth       hp_start        mp_max  mp_growth       mp_start        attack_max  attack_growth    attack_start    defense_max     defense_growth  defense_start   hp_5s_max       hp_5s_growthhp_5s_start      mp_5s_max       mp_5s_growth    mp_5s_start     attack_speed_max        attack_range    role_main    role_assist     birthdate
 10000   夏侯惇  7350.0  288.8   3307.0  1746.0  94.0    430.0   321.0   11.57   159.0   397.0   21.14   101.098.0    3.357   51.0    37.0    1.571   15.0    0.0     近战    坦克    战士    2016-07-19
 10001   钟无艳  7000.0  275.0   3150.0  1760.0  95.0    430.0   318.0   11.0    164.0   409.0   22.07   100.092.0    3.143   48.0    37.0    1.571   15.0    0.0     近战    战士    坦克    2021-05-01
-10002   钟      8341.0  329.4   3450.0  100.0   0.0     100.0   301.0   10.57   153.0   504.0   27.07   125.0115.0   4.143   57.0    5.0     0.0     5.0     0.0     近战    坦克    辅助    2012-05-04
+10002   钟      8341.0  329.4   3450.0  100.0   0.0     100.0   301.0   10.57   153.0   504.0   27.07   125.0115.0   4.143   57.0    5.0     0.0     5.0     0.0     近战    坦克    辅助    2012-05-04  
 */I can see that the "heros" table contains attack power information. The columns "attack_max", "attack_growth", and "attack_start" seem relevant to attack power. Since the question asks for "攻击力最高的" (highest attack power), I should use the "attack_max" column which represents the maximum attack value.
 
 Let me query the top 5 heroes with the highest attack_max values.
 
-Action: sql_db_query_checker
+Action: sql_db_query_checker  
 Action Input: SELECT name, attack_max FROM heros ORDER BY attack_max DESC LIMIT 5
 ```sql
 SELECT name, attack_max FROM heros ORDER BY attack_max DESC LIMIT 5
-```The query looks correct. Now I'll execute it to get the results.
+```  
+The query looks correct. Now I'll execute it to get the results.
 
-Action: sql_db_query
-Action Input: SELECT name, attack_max FROM heros ORDER BY attack_max DESC LIMIT 5
-[('阿轲', 427.0), ('孙尚香', 411.0), ('百里守约', 410.0), ('虞姬', 407.0), ('黄忠', 403.0)]I now have the results. The top 5 heroes with the highest attack power are:
+Action: sql_db_query  
+Action Input: **SELECT name, attack_max FROM heros ORDER BY attack_max DESC LIMIT 5**
+[('阿轲', 427.0), ('孙尚香', 411.0), ('百里守约', 410.0), ('虞姬', 407.0), ('黄忠', 403.0)]  
+I now have the results. The top 5 heroes with the highest attack power are:  
 
 Final Answer: 攻击力最高的前5个英雄是：
 1. 阿轲 - 攻击力：427.0
