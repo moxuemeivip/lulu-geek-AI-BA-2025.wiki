@@ -6,7 +6,7 @@ The SQLDatabaseToolkit is typically used with models that have strong reasoning 
 
 #### Qwen-Turbo Support
 
-Qwen-Turbo (via DashScope):
+Qwen-Turbo (via DashScope):  
 • Does not natively support SQLDatabaseToolkit
 
 • While it can generate SQL queries, it wasn't specifically fine-tuned for SQL generation tasks
