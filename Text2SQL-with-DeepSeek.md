@@ -61,8 +61,9 @@ toolkit = SQLDatabaseToolkit(db=db, llm=llm)
 If you're specifically looking for free options, DeepSeek models currently offer good free tiers that can handle SQL generation tasks effectively when properly prompted.
 
 ***
-Hands-on test:  
+# Hands-on test:  
 [pip安装各种依赖包](http://class.wucai.com/#/7-python)  
+  
 ```Python
 from langchain_community.agent_toolkits.sql.base import create_sql_agent
 from langchain_community.agent_toolkits.sql.toolkit import SQLDatabaseToolkit
