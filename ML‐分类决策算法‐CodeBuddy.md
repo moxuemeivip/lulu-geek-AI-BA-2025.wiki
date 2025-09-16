@@ -1,4 +1,4 @@
-[CodeBuddy IDE download](https://copilot.tencent.com/ide/) 
+# [CodeBuddy IDE download](https://copilot.tencent.com/ide/) 
 
 [DeepSeek V3.1 发布，采用了混合推理架构](https://www.infoq.cn/article/9Y8qGo3izA5R78JEgYl2)
 
@@ -10,6 +10,7 @@ Cursor 免费额度已用完:
 Try other free tools(CodeBuddy) with limited models:  
 <img width="487" height="209" alt="image" src="https://github.com/user-attachments/assets/12b95096-9c4c-42ff-9698-ec1f789b4465" /><br>
 
+# 读取数据表字段含义  
 ```
 用Python帮我查看policy_data.xlsx 的数据表字段含义, 以及前5行数据
 ```
@@ -48,6 +49,7 @@ print("\n数值型字段的基本统计信息:")
 print(data.describe().to_string())
 ```
 
+# Prompt尝试分析关键特征  
 ```
 帮我查看
 1)年龄分布
@@ -60,7 +62,9 @@ print(data.describe().to_string())
 <img width="1153" height="594" alt="image" src="https://github.com/user-attachments/assets/9531f3ae-444e-4a55-b484-8a1722ee3e1c" /><br>
 <img width="611" height="383" alt="image" src="https://github.com/user-attachments/assets/198f1683-13eb-490d-9dd7-674497bfabd1" /><br>
 
-```
+# 尝试用可解释比较强的回归模型分析   
+若准确率比较高, 加上这种模型的可解释性有点, 将是完美的选择  
+``` 
 我想用逻辑回归 对renewal进行分类建模
 ```
 <img width="776" height="808" alt="image" src="https://github.com/user-attachments/assets/f134c750-6380-4c0b-986a-784074b86c21" /><br>
