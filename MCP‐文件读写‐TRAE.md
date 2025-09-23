@@ -6,7 +6,7 @@ demo.txt file content:
 hello world
 ```
 
-## Local MCP source file   
+## Local MCP source file with Python  
 file_server.py    
 ```Python
 """
@@ -54,6 +54,20 @@ if __name__ == "__main__":
             print(json.dumps(response), flush=True)
         except Exception as e:
             print(json.dumps({"status": "error", "message": str(e)}), flush=True)
+```
+
+Did not manually updated the IDE MCP settings(MCP 配置文件), but if requires it should be like following:   
+```
+{
+  "mcpServers": {
+    "file-server": {
+      "command": "python",
+      "args": [
+        "file_server.py"
+      ]
+    }
+  }
+}
 ```
 
 ## Prompt in TRAE CN without MCP 
