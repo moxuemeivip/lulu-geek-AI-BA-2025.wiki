@@ -251,6 +251,29 @@ result Charts:CASE-数据上涨/CorrelationCharts
 
 
 
+Notes  
+```PowerShell
+git config --global user.email "moxuemeivip@126.com"
+git config --global user.name "moxuemeivip"
+
+cd C:\lulu-geek-AI-BA-2025
+git init
+
+git remote add origin https://github.com/moxuemeivip/lulu-geek-AI-BA-2025.git
+
+git pull origin Master
+
+该路径下所有文件
+git add .
+
+git commit -m "Initial commit with cases"
+
+git branch -M Master
+
+git push -u origin Master
+
+```
+
 
 
 
