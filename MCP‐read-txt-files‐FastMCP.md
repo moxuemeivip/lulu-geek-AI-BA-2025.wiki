@@ -17,10 +17,10 @@ if __name__ == "__main__":
 Code in Path CASE-MCP-SDK  
 
 # Prerequisites
-### install MCP
+### 1.Install MCP
 pip install mcp -i [ https://pypi.tuna.tsinghua.edu.cn/simple](https://pypi.tuna.tsinghua.edu.cn/simple)
 
-### install Node.JS
+### 2.Install Node.JS
 [Visit the official Node.js website to download](https://nodejs.org/en/download/) 
 
 After installation is complete, verify it by opening Command Prompt or PowerShell and typing:  
@@ -121,7 +121,7 @@ Then visit `http://localhost:5000` in your browser.
 
 ---
 
-### upgrade typer to supported(latest) version
+### 3.Upgrade typer to supported(latest) version
 
 Run command get error:  
 ```
@@ -154,7 +154,7 @@ mcp dev txt_counter.py
 ```
 <img width="905" height="164" alt="image" src="https://github.com/user-attachments/assets/47d12958-cb59-4d50-9b8b-a2bda16cc669" /><br>
 
-### Install uv to support the uv command
+### 4.Install uv to support the uv command
 
 ```
 when try to connect from MCP, get following error:  
